@@ -1,5 +1,5 @@
 ## 用PHP开发APP接口
-###目录结构
+### 目录结构
 ```
 app
 |--files            存放文件目录
@@ -14,3 +14,4 @@ app
 |--list.php         app信息列表接口
 |--response.php     请求响应信息处理类
 |--test.php         测试文件
+```
